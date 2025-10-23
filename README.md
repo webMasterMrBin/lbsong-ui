@@ -1,0 +1,1 @@
+rollup config for ui liarary (personal learning only)
